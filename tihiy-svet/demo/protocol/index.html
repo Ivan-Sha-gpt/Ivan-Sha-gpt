@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Экскурсия — протокол встречи</title>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="protocol.css">
+</head>
+<body class="ts-site">
+  <main class="ts-container protocol">
+    <header class="ts-header">
+      <strong class="document-name">Протокол встречи</strong>
+      <span class="ts-caption">Тема: экскурсия</span>
+    </header>
+
+    <section class="ts-intro" aria-labelledby="page-title">
+      <p class="ts-marker">РЕШЕНИЕ · ПОРУЧЕНИЕ · ПРЕДЛОЖЕНИЕ</p>
+      <h1 id="page-title">Запись на экскурсию</h1>
+      <p class="ts-muted intro-copy">Итоги встречи с отсылками к исходным репликам. Предложение о вечерней группе отделено от принятого решения.</p>
+    </section>
+
+    <section class="ts-section" aria-labelledby="decision-title">
+      <div class="section-heading">
+        <h2 id="decision-title">Принятое решение</h2>
+        <a class="source-link" href="#n1">Источник N1</a>
+      </div>
+      <p class="decision">Открыть запись на экскурсию в среду.</p>
+      <dl class="ts-fields">
+        <dt>Когда</dt><dd>В среду</dd>
+        <dt>Ответственный за открытие записи</dt><dd>Не указан в N1</dd>
+      </dl>
+    </section>
+
+    <section class="ts-section" aria-labelledby="task-title">
+      <div class="section-heading">
+        <h2 id="task-title">Поручение</h2>
+        <a class="source-link" href="#n2">Источник N2</a>
+      </div>
+      <dl class="ts-fields">
+        <dt>Задача</dt><dd>Проверить форму</dd>
+        <dt>Ответственный</dt><dd>Координатор</dd>
+        <dt>Срок</dt><dd>До вторника</dd>
+      </dl>
+    </section>
+
+    <section class="ts-section" aria-labelledby="proposal-title">
+      <div class="section-heading">
+        <h2 id="proposal-title">Предложение для обсуждения</h2>
+        <a class="source-link" href="#n3">Источник N3</a>
+      </div>
+      <aside class="ts-warning" aria-label="Решение о вечерней группе не принято">
+        <strong>Вечерняя группа — пока предложение</strong>
+        <p>Ведущий предложил добавить вечернюю группу. Вернуться к обсуждению после первых заявок.</p>
+        <p>В N3 нет принятого решения о добавлении группы.</p>
+      </aside>
+    </section>
+
+    <section class="ts-section" aria-labelledby="source-title">
+      <h2 id="source-title">Исходные реплики</h2>
+      <p class="ts-caption">Источник: «Другая_встреча.md». Цитаты сохранены для сверки с итогами.</p>
+      <div class="transcript">
+        <blockquote class="ts-source" id="n1">
+          <p class="speaker"><span class="ts-marker">N1</span> Ведущий</p>
+          <p>«Решили открыть запись на экскурсию в среду».</p>
+        </blockquote>
+        <blockquote class="ts-source" id="n2">
+          <p class="speaker"><span class="ts-marker">N2</span> Координатор</p>
+          <p>«Я проверю форму до вторника».</p>
+        </blockquote>
+        <blockquote class="ts-source" id="n3">
+          <p class="speaker"><span class="ts-marker">N3</span> Ведущий</p>
+          <p>«Предлагаю добавить вечернюю группу. Вернёмся к этому после первых заявок».</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <footer class="document-footer ts-caption">
+      <p>Календарные даты в исходнике не указаны: «в среду» и «до вторника» сохранены без преобразования в даты.</p>
+    </footer>
+  </main>
+</body>
+</html>

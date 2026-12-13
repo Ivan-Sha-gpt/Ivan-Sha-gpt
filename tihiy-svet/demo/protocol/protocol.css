@@ -1,0 +1,24 @@
+/* Компоновка контентной страницы поверх локальной основы theme.css. */
+.ts-site .protocol { max-width: 1120px; }
+.ts-site .document-name { font-size: 20px; font-weight: 700; }
+.ts-site .intro-copy { max-width: 760px; }
+.ts-site .ts-intro { margin-block: 32px; }
+.ts-site .section-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px 24px; margin-bottom: 16px; }
+.ts-site .section-heading h2 { margin: 0; }
+.ts-site .source-link { color: var(--ts-lime); font: 13px/1.6 Consolas, monospace; text-underline-offset: 4px; padding-block: 10px; }
+.ts-site .source-link:hover { text-decoration-thickness: 2px; }
+.ts-site .decision { font-size: 24px; line-height: 1.5; font-weight: 600; margin: 0 0 16px; }
+.ts-site .ts-fields { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); margin-bottom: 0; }
+.ts-site .ts-warning p { margin: 12px 0 0; }
+.ts-site .transcript { display: grid; gap: 24px; }
+.ts-site blockquote { margin: 0; scroll-margin-top: 24px; }
+.ts-site blockquote p { margin: 0; }
+.ts-site blockquote .speaker { margin-bottom: 8px; color: var(--ts-muted); font-size: 15px; }
+.ts-site .speaker .ts-marker { margin-right: 12px; }
+.ts-site .document-footer { border-top: 1px solid var(--ts-line); margin-top: 32px; padding-top: 16px; }
+@media (max-width: 760px) {
+  .ts-site .decision { font-size: 22px; }
+  .ts-site .ts-fields { display: block; }
+  .ts-site .ts-fields dt { padding-bottom: 0; border-bottom: 0; }
+  .ts-site .ts-fields dd { padding-top: 4px; }
+}

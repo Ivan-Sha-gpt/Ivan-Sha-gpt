@@ -1,0 +1,13 @@
+{
+  "name": "tihiy-svet-lead-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --watch-path=server.js --watch-path=app.js --watch-path=card.js --watch-path=catalog.js --watch-path=product-name.js --watch-path=crm.js --watch-path=public server.js",
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": { "openai": "^6.0.0" }
+}

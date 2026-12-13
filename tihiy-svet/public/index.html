@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Лид-студия Тихий свет</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body><main>
+<header><span class="brand">ТИХИЙ СВЕТ <span class="dot">●</span></span><span class="tag">Внутренний инструмент · Этап 4</span></header>
+<section class="intro"><p class="eyebrow">ПОМОЩНИК МЕНЕДЖЕРА</p><h1>Лид-студия <span>Тихий свет</span></h1><p>Превратите обращение покупателя в понятный текст: что нужно клиенту и какие детали стоит уточнить.</p></section>
+<div id="health" role="status">Проверяем настройку…</div>
+<div class="workspace"><div class="input-column"><section class="panel message-panel"><div class="panel-title"><h2><span class="step" aria-hidden="true">01 /</span><label for="message">Сообщение покупателя</label></h2><span id="length">0 / 4000</span></div>
+<textarea id="message" maxlength="4000" placeholder="Вставьте сообщение покупателя…"></textarea>
+<div class="actions"><button id="load" class="secondary">Загрузить обращение</button><button id="send" disabled>Получить текстовый ответ</button><button id="build" disabled>Собрать карточку</button></div>
+<p class="hint">Загрузка примера не обращается к OpenAI. Запрос отправляется только по кнопке получения ответа.</p></section>
+<section class="panel result"><p class="eyebrow">РЕЗУЛЬТАТ</p><h2>Разбор обращения</h2><p id="notice" role="status">Здесь появится ответ для менеджера.</p><div id="output"></div><dl id="metadata"></dl></section></div>
+<div class="output-column"><section class="panel card-panel"><h2><span class="step" aria-hidden="true">02 /</span>Карточка обращения</h2><p id="card-notice" role="status">Карточка ещё не собрана.</p><dl id="card-fields"></dl><p class="hint">Готово к проверке — черновик для менеджера. Это не подтверждённый заказ и не разрешение на сохранение.</p><details><summary>Как получен результат</summary><p>JSON модели до серверной проверки; ниже — результат проверки. Имена полей соответствуют API.</p><pre id="card-json"></pre></details></section>
+<section class="panel card-panel"><h2><span class="step" aria-hidden="true">03 /</span>Проверка каталога</h2><button id="check-catalog" disabled>Проверить каталог</button><p class="hint">Доступно после актуальной карточки с товаром. До двух запросов к модели. Записи, заказа и резервирования не происходит.</p><p id="catalog-notice" role="status">Сначала соберите карточку.</p><div id="catalog-result"></div><details><summary>Подробности выполнения</summary><pre id="catalog-trace"></pre></details></section>
+<section class="panel card-panel"><h2><span class="step" aria-hidden="true">04 /</span>Локальная мини-CRM</h2><p>Сохраняется черновик обращения, не заказ и не резерв.</p><button id="save-draft" disabled>Сохранить черновик</button><button id="retry-save" hidden>Повторить ту же операцию</button><p id="save-notice" role="status"></p><h3>Сохранённые обращения</h3><button id="refresh-leads" class="secondary">Обновить список</button><div id="leads-list"></div><pre id="lead-detail"></pre><details><summary>Выполнение сохранения</summary><pre id="save-trace"></pre></details></section>
+</div></div><dialog id="review-dialog"><h2>Проверка перед сохранением</h2><p>Проверьте исходную потребность, каталог, расчёт и вопросы. С вопросами можно сохранить черновик.</p><div id="review-snapshot"></div><button id="confirm-save">Подтверждаю сохранение</button><button id="cancel-save" class="secondary">Отмена</button></dialog>
+<footer><span id="counter">Запросов за запуск: 0 / 50</span><span>Счётчик запросов, не денежный лимит. При перезапуске сбрасывается.</span></footer>
+</main></body></html>

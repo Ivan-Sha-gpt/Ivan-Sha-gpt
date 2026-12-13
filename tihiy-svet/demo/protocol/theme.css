@@ -1,0 +1,83 @@
+/* Опциональная основа. Добавить ts-site к корню нужного сайта/раздела. */
+.ts-site {
+  color-scheme: dark;
+  --ts-bg: #101214;
+  --ts-surface: #191d20;
+  --ts-text: #f4f5ef;
+  --ts-muted: #a8b0b4;
+  --ts-line: #3b4347;
+  --ts-lime: #d8f36a;
+  --ts-on-lime: #171b0b;
+  --ts-amber-bg: #302717;
+  --ts-amber: #f4d18a;
+  --ts-red-bg: #321d20;
+  --ts-red: #ffb3b7;
+  margin: 0;
+  background: var(--ts-bg);
+  color: var(--ts-text);
+  font: 16px/1.6 "Segoe UI", Arial, sans-serif;
+}
+.ts-site *, .ts-site *::before, .ts-site *::after { box-sizing: border-box; }
+.ts-site [hidden] { display: none !important; }
+.ts-site .ts-container { width: min(100%, 1440px); margin-inline: auto; padding: 32px 48px; }
+.ts-site .ts-header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 16px; padding-bottom: 24px; border-bottom: 1px solid var(--ts-line); }
+.ts-site .ts-brand { font-size: 20px; font-weight: 800; letter-spacing: 3px; }
+.ts-site .ts-marker { color: var(--ts-lime); font: 600 13px/1.6 Consolas, monospace; letter-spacing: 1.5px; }
+.ts-site .ts-intro { margin-block: 28px; }
+.ts-site h1 { margin: 12px 0; font-family: "Bahnschrift SemiCondensed", "Arial Narrow", Impact, "Segoe UI", sans-serif; font-size: clamp(40px, 4vw, 56px); font-weight: 900; line-height: 1.1; letter-spacing: -1px; text-transform: uppercase; overflow-wrap: anywhere; }
+.ts-site h2 { font-size: 18px; line-height: 1.5; letter-spacing: .6px; margin: 0 0 20px; }
+.ts-site h3 { font-size: 15px; line-height: 1.6; margin: 20px 0 12px; }
+.ts-site p { overflow-wrap: anywhere; }
+.ts-site .ts-muted { color: var(--ts-muted); }
+.ts-site .ts-caption { color: var(--ts-muted); font-size: 13px; }
+.ts-site .ts-workspace { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1.32fr); gap: 36px; align-items: start; }
+.ts-site .ts-input, .ts-site .ts-results, .ts-site .ts-section { min-width: 0; }
+.ts-site .ts-results { padding-left: 36px; border-left: 1px solid var(--ts-line); }
+.ts-site .ts-section + .ts-section { margin-top: 28px; padding-top: 28px; border-top: 1px solid var(--ts-line); }
+.ts-site .ts-field { display: grid; gap: 10px; }
+.ts-site .ts-field label { font-size: 15px; font-weight: 600; }
+.ts-site textarea, .ts-site input, .ts-site select { min-width: 0; max-width: 100%; background: var(--ts-surface); color: var(--ts-text); border: 1px solid #697277; border-radius: 8px; padding: 14px 16px; font: inherit; }
+.ts-site textarea { width: 100%; height: 210px; min-height: 190px; resize: vertical; }
+.ts-site ::placeholder { color: var(--ts-muted); opacity: 1; }
+.ts-site .ts-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.ts-site .ts-actions--stack { display: grid; gap: 10px; }
+.ts-site .ts-button { min-height: 46px; max-width: 100%; padding: 12px 19px; border: 1px solid #788185; border-radius: 7px; color: var(--ts-text); background: transparent; font: 600 15px/1.5 "Segoe UI", Arial, sans-serif; cursor: pointer; overflow-wrap: anywhere; }
+.ts-site .ts-button--primary { background: var(--ts-lime); border-color: var(--ts-lime); color: var(--ts-on-lime); }
+.ts-site .ts-button:hover:not(:disabled) { background: #272e32; border-color: var(--ts-text); }
+.ts-site .ts-button--primary:hover:not(:disabled) { background: #e5ff87; color: var(--ts-on-lime); border-color: #e5ff87; }
+.ts-site .ts-button:disabled { background: #1d2225; color: #9da5a9; border: 1px dashed #4f595e; cursor: not-allowed; }
+.ts-site :where(button, input, textarea, select, summary, a):focus-visible { outline: 3px solid var(--ts-lime); outline-offset: 4px; }
+.ts-site .ts-fields { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 0 24px; margin: 16px 0; font-size: 15px; font-variant-numeric: tabular-nums; }
+.ts-site .ts-fields dt, .ts-site .ts-fields dd { min-width: 0; margin: 0; padding-block: 10px; border-bottom: 1px solid var(--ts-line); overflow-wrap: anywhere; white-space: pre-wrap; }
+.ts-site .ts-fields dt { color: var(--ts-muted); }
+.ts-site .ts-fields dd { font-weight: 550; }
+.ts-site .ts-number { text-align: right; font-variant-numeric: tabular-nums; }
+.ts-site .ts-total { font-size: 32px; line-height: 1.2; color: var(--ts-lime); font-weight: 700; }
+.ts-site .ts-calculation { background: var(--ts-surface); border-radius: 8px; padding: 18px; }
+.ts-site .ts-source { border-left: 2px solid var(--ts-lime); padding-left: 16px; }
+.ts-site .ts-warning { color: var(--ts-amber); background: var(--ts-amber-bg); border: 1px solid #8b713e; border-left: 4px solid var(--ts-amber); border-radius: 7px; padding: 16px 18px; }
+.ts-site .ts-error { color: var(--ts-red); background: var(--ts-red-bg); border: 1px solid #a05b64; border-left: 4px solid #ff929f; border-radius: 7px; padding: 16px 18px; }
+.ts-site .ts-stale { border-left: 3px dashed var(--ts-amber); padding-left: 14px; }
+.ts-site .ts-stale-label { display: block; color: var(--ts-amber); font: 600 13px/1.6 Consolas, monospace; }
+.ts-site details { min-width: 0; margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--ts-line); }
+.ts-site summary { color: var(--ts-muted); font: 13px/1.6 Consolas, monospace; cursor: pointer; }
+.ts-site pre { max-width: 100%; background: var(--ts-surface); border: 1px solid var(--ts-line); border-radius: 7px; padding: 16px; white-space: pre-wrap; overflow-wrap: anywhere; font: 13px/1.65 Consolas, monospace; }
+.ts-site dialog { width: min(860px, calc(100% - 36px)); max-height: calc(100dvh - 40px); overflow-y: auto; padding: 28px; color: var(--ts-text); background: var(--ts-bg); border: 1px solid #7a858b; border-radius: 10px; }
+.ts-site dialog:not([open]) { display: none; }
+.ts-site dialog::backdrop { background: #000b; }
+@media (max-width: 1100px) {
+  .ts-site .ts-container { padding: 26px 28px; }
+  .ts-site .ts-workspace { grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: 24px; }
+  .ts-site .ts-results { padding-left: 24px; }
+}
+@media (max-width: 760px) {
+  .ts-site .ts-container { padding: 22px 20px; }
+  .ts-site h1 { font-size: clamp(32px, 10vw, 40px); }
+  .ts-site .ts-workspace { display: block; }
+  .ts-site .ts-results { border-left: 0; border-top: 1px solid var(--ts-line); margin-top: 28px; padding: 26px 0 0; }
+  .ts-site .ts-actions { flex-direction: column; }
+  .ts-site .ts-actions .ts-button { width: 100%; }
+  .ts-site .ts-fields { gap: 0 16px; }
+  .ts-site .ts-total { font-size: 28px; }
+  .ts-site dialog { padding: 20px; }
+}

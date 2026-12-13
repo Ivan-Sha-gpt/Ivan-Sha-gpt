@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Графит и лайм — статическая компоновка</title>
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body class="ts-site">
+  <main class="ts-container">
+    <header class="ts-header">
+      <strong class="ts-brand">НАЗВАНИЕ ПРОЕКТА</strong>
+      <span class="ts-caption">Пример визуальной системы</span>
+    </header>
+    <section class="ts-intro">
+      <p class="ts-marker">РАБОЧЕЕ ПРОСТРАНСТВО</p>
+      <h1>Заголовок страницы</h1>
+      <p class="ts-muted">Статический образец оформления. Кнопки отключены: бизнес-логики здесь нет.</p>
+    </section>
+    <div class="ts-workspace">
+      <section class="ts-input">
+        <h2><span class="ts-marker" aria-hidden="true">01 / </span>Исходные данные</h2>
+        <div class="ts-field">
+          <label for="example-message">Сообщение</label>
+          <textarea id="example-message" placeholder="Здесь будет текст пользователя"></textarea>
+        </div>
+        <div class="ts-actions ts-actions--stack">
+          <button type="button" class="ts-button" disabled>Вторичное действие</button>
+          <button type="button" class="ts-button ts-button--primary" disabled>Основное действие</button>
+        </div>
+        <p class="ts-caption">При реализации подключите только действия из задачи проекта.</p>
+      </section>
+      <div class="ts-results">
+        <section class="ts-section">
+          <h2><span class="ts-marker" aria-hidden="true">02 / </span>Результат</h2>
+          <dl class="ts-fields">
+            <dt>Название</dt><dd>Не указано</dd>
+            <dt>Количество</dt><dd class="ts-number">Не указано</dd>
+          </dl>
+          <p class="ts-caption">Результаты появятся после выполнения реального действия.</p>
+        </section>
+        <section class="ts-section">
+          <h2>Оформление предупреждения</h2>
+          <aside class="ts-warning">
+            <strong>Пример предупреждения</strong>
+            <p>Показывайте здесь реальную причину и действие для пользователя.</p>
+          </aside>
+          <details>
+            <summary>Технические подробности</summary>
+            <p class="ts-caption">Оставляйте существующие подробности доступными, без секретов.</p>
+          </details>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
